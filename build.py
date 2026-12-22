@@ -9,6 +9,10 @@ ROOT = pathlib.Path(__file__).parent
 SITE = "https://fractal-fox.github.io"
 header = (ROOT / "assets/header.html").read_text()
 footer = (ROOT / "assets/footer.html").read_text()
+# The logo's drawing, copied into pages that show it large. An inline copy always renders;
+# <use href="file.svg#id"> pointing at another file fails in some browsers.
+logo_svg = (ROOT / "assets/logo.svg").read_text()
+logo = logo_svg[logo_svg.index('<g id="fox">') : logo_svg.rindex("</g>") + 4].replace(' id="fox"', "")
 urls = []
 
 for src in sorted((ROOT / "pages").rglob("*.html")):
@@ -17,7 +21,7 @@ for src in sorted((ROOT / "pages").rglob("*.html")):
     path = meta["path"]
     url = f"{SITE}/" + re.sub(r"(^|/)index\.html$", r"\1", path)
     href = "/" + re.sub(r"(^|/)index\.html$", r"\1", path)
-    body = m.group(2).replace(f'<a href="{href}">', f'<a href="{href}" aria-current="page">')
+    body = m.group(2).replace("{{LOGO}}", logo).replace(f'<a href="{href}">', f'<a href="{href}" aria-current="page">')
     if path != "404.html":
         urls.append(url)
     html = f"""<!DOCTYPE html>

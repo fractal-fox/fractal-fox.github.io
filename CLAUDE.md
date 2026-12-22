@@ -6,6 +6,7 @@ Company website, served by GitHub Pages from `main` at https://fractal-fox.githu
 
 - Edit pages in `pages/` (front matter: title, description, path). Shared header and footer are `assets/header.html` and `assets/footer.html`; styles are `style.css`.
 - `python3 build.py` writes the root `.html` files, `sitemap.xml` and `robots.txt`. Commit them: Pages serves the repo as it is.
+- Large logos are inlined at build time: write `{{LOGO}}` inside an `<svg viewBox="0 0 64 64">`. Never use `<use href="/assets/logo.svg#…">`: some browsers fail to render references to another file.
 - `./check.sh` rebuilds, then fails on `[[PLACEHOLDER]]` markers or broken internal links. Run it before every commit.
 - Preview: `python3 -m http.server 8765 --directory .` (links are site-absolute, so open from the root).
 
