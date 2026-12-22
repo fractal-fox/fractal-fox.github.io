@@ -1,13 +1,13 @@
 :root {
   --bg: #ffffff; --bg-alt: #f6f7f9; --text: #1f2328; --muted: #5b6470; --line: #e3e6ea;
-  --accent: #3e6b4f; --accent-strong: #2c513a; --accent-soft: #eaf2ec; --card: #ffffff;
+  --accent: #c2410c; --accent-strong: #9a3412; --accent-soft: #fff1e8; --card: #ffffff;
   --radius: 20px; --max: 1120px;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f1115; --bg-alt: #161920; --text: #e8eaed; --muted: #a4abb6; --line: #2a2f38;
-    --accent: #8cc5a0; --accent-strong: #b5dcc2; --accent-soft: #15231a; --card: #161920;
+    --accent: #ff8a3d; --accent-strong: #ffb07a; --accent-soft: #2a1a10; --card: #161920;
   }
 }
 * { box-sizing: border-box; }
@@ -56,10 +56,11 @@ h3 { font-size: 1.2rem; font-weight: 640; }
   width: 100%; max-width: 420px; aspect-ratio: 1; justify-self: end; border-radius: 32px; display: grid; place-items: center;
   border: 1px solid var(--line);
   background:
-    radial-gradient(var(--line) 1.4px, transparent 1.6px) 0 0 / 22px 22px,
+    linear-gradient(60deg, transparent 49.5%, var(--line) 49.5% 50.5%, transparent 50.5%) 0 0 / 48px 83px,
+    linear-gradient(-60deg, transparent 49.5%, var(--line) 49.5% 50.5%, transparent 50.5%) 0 0 / 48px 83px,
     linear-gradient(160deg, var(--accent-soft), var(--bg-alt));
 }
-.hero-art svg { width: 62%; height: auto; filter: drop-shadow(0 24px 32px rgba(62, 107, 79, .28)); }
+.hero-art svg { width: 62%; height: auto; filter: drop-shadow(0 24px 32px rgba(194, 65, 12, .25)); }
 @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; } .hero-art { display: none; } }
 .hero { padding: 120px 0 104px; position: relative; overflow: hidden; }
 .hero::after {
@@ -74,7 +75,7 @@ h3 { font-size: 1.2rem; font-weight: 640; }
 .btn:hover { text-decoration: none; }
 .btn.primary { background: var(--accent); color: #fff; }
 .btn.primary:hover { background: var(--accent-strong); }
-@media (prefers-color-scheme: dark) { .btn.primary { color: #0b1a10; } }
+@media (prefers-color-scheme: dark) { .btn.primary { color: #1a0d05; } }
 .btn.ghost { border-color: var(--line); color: var(--text); }
 .btn.ghost:hover { background: var(--bg-alt); }
 
