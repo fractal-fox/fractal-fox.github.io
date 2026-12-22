@@ -120,7 +120,7 @@ h3 { font-size: 1.2rem; font-weight: 640; }
 @media (max-width: 640px) { .band { padding: 40px 28px; } }
 
 /* Prose pages */
-.prose { max-width: 760px; padding: 72px 0 96px; }
+.prose { max-width: 808px; padding-top: 72px; padding-bottom: 96px; }
 .prose h1 { font-size: clamp(2rem, 5vw, 3rem); max-width: none; }
 .prose h2 { font-size: 1.4rem; margin: 48px 0 12px; max-width: none; }
 .prose p, .prose li { color: var(--text); }
@@ -128,7 +128,7 @@ h3 { font-size: 1.2rem; font-weight: 640; }
 
 /* Footer */
 footer.site { border-top: 1px solid var(--line); padding: 56px 0 40px; font-size: .92rem; color: var(--muted); }
-footer.site .cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; }
+footer.site .cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 32px; }
 @media (max-width: 720px) { footer.site .cols { grid-template-columns: 1fr 1fr; } }
 footer.site h4 { color: var(--text); font-size: .9rem; margin: 0 0 12px; }
 footer.site ul { list-style: none; padding: 0; margin: 0; }
@@ -136,3 +136,18 @@ footer.site li { margin: 6px 0; }
 footer.site a { color: var(--muted); }
 footer.site a:hover { color: var(--text); }
 footer.site .legal { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+/* App pages */
+.subnav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+.subnav a { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+.subnav a:hover { color: var(--text); text-decoration: none; background: var(--bg-alt); }
+.subnav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+.app-hero { padding-top: 56px; }
+.hindi { display: block; font-size: .5em; color: var(--muted); font-weight: 600; margin-top: 8px; }
+.link-card { color: var(--text); transition: border-color .15s, transform .15s; }
+.link-card:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-2px); }
+.link-card h3 { color: var(--accent); }
+.table { overflow-x: auto; }
+.prose table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 16px 0; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid var(--line); }
+.prose th { color: var(--muted); font-weight: 600; }

@@ -15,4 +15,6 @@ Company website (brand: **Sage**, with a sage-leaf logo and sage-green palette),
 - No invented claims: no client lists, user counts, team size, years of experience or testimonials. Everything must be true today.
 - No third-party scripts, fonts, analytics or cookies; `privacy.html` promises that.
 - One folder per released app with its privacy, terms and account-deletion pages. Once Play Console links to a page, never move or rename it.
-- Unreleased apps' pages are drafted in the private `org-decisions` repo (`sage/public-pages-draft/`). The home page mentions the first app only as "a Vedic astrology companion" until its name is cleared.
+- Pandit Vaani: `pages/pandit-vaani/` (overview, privacy, terms, delete-account). Play Console links to these; keep the paths. They must match what the app and server really do: update them, and "Last updated", when data, retention, third parties or payments change.
+- The deletion page promises an in-app delete option. It must exist in the app before the first Play submission.
+- Future apps' pages can be drafted in the private `org-decisions` repo first, if the app should stay unannounced.
