@@ -1,3 +1,3 @@
 # fractal-fox.github.io
 
-Public pages for Fractal Fox apps: privacy policies, terms, account deletion and support, served at https://fractal-fox.github.io. Each released app gets its own folder.
+The Fractal Fox website: company pages, website privacy notice, responsible AI notes, and each released app's privacy, terms and support pages. Built from `pages/` with `python3 build.py`; see `CLAUDE.md`.
