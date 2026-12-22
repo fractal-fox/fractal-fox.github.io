@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fractal Fox">
-  <g id="fox">
-  <path d="M8 6 L24 22 L32 18 L40 22 L56 6 L52 34 L32 58 L12 34 Z" fill="#E8590C"/>
-  <path d="M24 22 L32 18 L40 22 L32 34 Z" fill="#FF8A3D"/>
-  <path d="M12 34 L24 22 L32 34 Z M52 34 L40 22 L32 34 Z" fill="#C2410C"/>
-  <path d="M12 34 L32 34 L32 58 Z" fill="#FFF4EC"/>
-  <path d="M52 34 L32 34 L32 58 Z" fill="#F3E2D6"/>
-  <path d="M28 52 L32 58 L36 52 Z" fill="#1F2328"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sage">
+  <g id="mark">
+    <g transform="rotate(35 32 32)">
+      <path d="M32 3 C45 12 50 26 46 40 C43 49 37 54 32 56 Z" fill="#7FA88A"/>
+      <path d="M32 3 C19 12 14 26 18 40 C21 49 27 54 32 56 Z" fill="#3E6B4F"/>
+      <path d="M32 8 V61" stroke="#F4F8F4" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M32 22 L41 16 M32 32 L44 25 M32 42 L42 36 M32 22 L23 16 M32 32 L20 25 M32 42 L22 36"
+            stroke="#F4F8F4" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+    </g>
   </g>
 </svg>

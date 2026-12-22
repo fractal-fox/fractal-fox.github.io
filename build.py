@@ -28,9 +28,9 @@ for src in sorted((ROOT / "pages").glob("*.html")):
 <meta name="description" content="{meta["description"]}">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#c2410c">
+<meta name="theme-color" content="#3e6b4f">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Fractal Fox">
+<meta property="og:site_name" content="Sage">
 <meta property="og:title" content="{meta["title"]}">
 <meta property="og:description" content="{meta["description"]}">
 <meta property="og:url" content="{url}">

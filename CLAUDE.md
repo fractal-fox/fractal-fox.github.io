@@ -1,6 +1,6 @@
 # fractal-fox.github.io
 
-Company website, served by GitHub Pages from `main` at https://fractal-fox.github.io.
+Company website (brand: **Sage**, with a sage-leaf logo and sage-green palette), served by GitHub Pages from `main` at https://fractal-fox.github.io.
 
 ## Build
 
@@ -11,7 +11,7 @@ Company website, served by GitHub Pages from `main` at https://fractal-fox.githu
 
 ## Rules
 
-- This repo is **public** (free GitHub plan), including every branch. Never put personal details here: no owner's name, address, phone or personal email. The public contact is contact.fractalfox@gmail.com.
+- This repo is **public** (free GitHub plan), including every branch. Never put personal details here: no owner’s name, address, phone or personal email. The public contact is contact.fractalfox@gmail.com.
 - No invented claims: no client lists, user counts, team size, years of experience or testimonials. Everything must be true today.
 - No third-party scripts, fonts, analytics or cookies; `privacy.html` promises that.
 - One folder per released app with its privacy, terms and account-deletion pages. Once Play Console links to a page, never move or rename it.
