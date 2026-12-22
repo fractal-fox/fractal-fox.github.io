@@ -19,3 +19,9 @@ Company website, served by GitHub Pages from `main` at https://fractalfoxlabs.co
 - Pandit Vaani: `pages/pandit-vaani/` (overview, privacy, terms, delete-account). Play Console links to these; keep the paths. They must match what the app and server really do: update them, and "Last updated", when data, retention, third parties or payments change.
 - The deletion page promises an in-app delete option. It must exist in the app before the first Play submission.
 - Future apps' pages can be drafted in the private `org-decisions` repo first, if the app should stay unannounced.
+
+## Describing AI in the apps
+
+- Say what is true today: Pandit Vaani's guide replies are all AI, so the pages say "AI guide", and the privacy policy and terms say so plainly. Do not word it so readers might think a human answers.
+- Before any human pandit answers users: update the privacy policy (a person may read chats, birth details and chart) and tell users in the app first; label each reply "AI" or "Human pandit" before the user pays; say so if AI drafts and a person approves; recheck the Play Console Data safety answers and store description.
+- Name the AI provider in the Pandit Vaani privacy policy once one is chosen (T-16).
