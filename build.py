@@ -6,7 +6,7 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).parent
-SITE = "https://fractal-fox.github.io"
+SITE = "https://fractalfoxlabs.com"
 header = (ROOT / "assets/header.html").read_text()
 footer = (ROOT / "assets/footer.html").read_text()
 # The logo's drawing, copied into pages that show it large. An inline copy always renders;

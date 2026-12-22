@@ -1,6 +1,6 @@
 # fractal-fox.github.io
 
-Company website, served by GitHub Pages from `main` at https://fractal-fox.github.io.
+Company website, served by GitHub Pages from `main` at https://fractalfoxlabs.com (custom domain set by the `CNAME` file; DNS at Cloudflare, records "DNS only"). The old https://fractal-fox.github.io address redirects there.
 
 ## Build
 
