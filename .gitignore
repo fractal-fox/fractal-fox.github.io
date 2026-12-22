@@ -1,0 +1,23 @@
+.DS_Store
+
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+local.properties
+credentials.json
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+secrets/
+# database dumps
+*.dump
+*.sql.gz
